@@ -1,0 +1,40 @@
+.calculator {
+    padding: 20px;
+    width: 500px;
+}
+.display {
+    background-color: black;
+    height: auto;
+    padding: 8px;
+    color: white;
+    font-size: 36px;
+    text-align: right;
+    margin: 0;
+    width: 100%;
+}
+.calculator-button {
+    width: 500px;
+}
+.button-number {
+    gap: 5px;
+    display: flex;
+    align-items: center;
+    width: 500px;
+}
+.td {
+    gap: 5px;
+    width: calc(100% / 4);
+}
+.button-action {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    width: 100%;
+}
+.td-action {
+    width: calc(100% / 2);
+}
+button {
+    width: 100%;
+    padding: 5px 0;
+}

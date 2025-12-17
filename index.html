@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <script src="jquery-3.7.1.min.js"></script>  
+        <link rel="stylesheet" href="main.css">
+        <title>電卓</title>
+    </head>
+
+    <body>
+        <div class="calculator">
+            <div>
+                <input type="text" class="display" name="display" value="0" disabled>
+            </div>
+            <table class="calculator-button">
+                <tr class="button-number">
+                    <td class="td">
+                        <button class="button">7</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">8</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">9</button>
+                    </td>
+                    <td class="td">
+                        <button class="button cal">+</button>
+                    </td>
+                </tr>
+                <tr class="button-number">
+                    <td class="td">
+                        <button class="button">4</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">5</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">6</button>
+                    </td>
+                    <td class="td">
+                        <button class="button cal"  data-op="-">-</button>
+                    </td>
+                </tr>
+                <tr class="button-number">
+                    <td class="td">
+                        <button class="button">1</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">2</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">3</button>
+                    </td>
+                    <td class="td">
+                        <button class="button cal">*</button>
+                    </td>
+                </tr>
+                <tr class="button-number">
+                    <td class="td">
+                        <button class="button">0</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">00</button>
+                    </td>
+                    <td class="td">
+                        <button class="button">.</button>
+                    </td>
+                    <td class="td">
+                        <button class="button cal" >/</button>
+                    </td>
+                </tr>
+                <tr class="button-action">
+                    <td class="td-action">
+                        <button class="button">AC</button>
+                    </td>
+                    <td class="td-action">
+                        <button class="button">=</button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>
